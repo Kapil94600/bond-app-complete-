@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "626392836679",
+    "project_id": "milo-app-89c4c",
+    "storage_bucket": "milo-app-89c4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626392836679:android:2525c7b5bf154d98241f62",
+        "android_client_info": {
+          "package_name": "com.bond.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIecJi8DrwU7bpE3eU3cevl7VQiTCaLEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626392836679:android:f9e49ae8679fca0a241f62",
+        "android_client_info": {
+          "package_name": "com.jony88.bond"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIecJi8DrwU7bpE3eU3cevl7VQiTCaLEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626392836679:android:1d19dc6ac838db60241f62",
+        "android_client_info": {
+          "package_name": "com.milo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIecJi8DrwU7bpE3eU3cevl7VQiTCaLEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
