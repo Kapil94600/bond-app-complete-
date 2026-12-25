@@ -1,0 +1,14 @@
+@"
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+.expo/
+.next/
+coverage/
+*.log
+*.keystore
+*.jks
+"@ | Set-Content .gitignore
